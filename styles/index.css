@@ -1,0 +1,115 @@
+.acceuil-introduction {
+    display: flex;
+    max-width: 1000px;
+    margin: auto;
+    align-items: flex-start;
+}
+.acceuil-introduction h1{
+    margin-bottom: 20px;
+}
+.acceuil-introduction p{
+    margin-bottom: 20px;
+}
+
+.acceuil-introduction a{
+    margin-top: 20px;
+    margin-left: 0px;
+    color : #fff;
+}
+.acceuil-introduction div{
+    padding-right: 80px;
+}
+.section-acceuil-photo{
+    background-color: #fff;
+}
+.acceuil-photos{
+    display: flex;
+    flex-direction: column;
+    gap:15px;
+}
+.acceuil-photos div{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap:15px;
+}
+.section-acceuil-photo h2{
+    color: black;
+    text-align: center;
+    margin-bottom: 60px ;
+    max-width: 1000px;
+}
+
+input, textarea{
+    border: none;
+    border-radius: 5px;
+    padding: 20px ;
+}
+form h2{
+    color: #a5b4fc;
+    text-align: center;
+    margin-bottom: 50px;
+}
+input[type="submit"]{
+  color : #fff;
+  margin: auto;
+  width: 200px;
+  margin-top: 15px;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 1000px;
+    margin: auto;
+}
+.form-email-nom{
+   display: flex;
+   flex-direction: row;
+   gap:15px;
+}
+.form-email-nom div{
+    flex:1;
+    display: flex;
+    gap:4px;
+    flex-direction: column;
+}
+@media screen and (max-width : 996px){
+ 
+    .acceuil-introduction{
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+    
+    }
+    .acceuil-introduction img{
+        width: 100%;
+        order:1;
+    }
+    .acceuil-introduction div{
+        padding-right: 0;
+        text-align: center;
+        order:2;
+    }
+    .acceuil-photos img{
+        object-fit: cover;
+        width: 100%;
+    }
+    .acceuil-photos{
+        padding: 20px;
+    }
+    .acceuil-photos div{
+        flex-direction: column;
+    }
+    .section-acceuil-photo{
+        padding: 50px 20px;
+    }
+    .section-contact{
+        padding:50px 20px;
+    }
+    .form-email-nom{
+        flex-direction: column;
+    }
+}

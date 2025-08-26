@@ -1,0 +1,44 @@
+
+
+.a-propos-container{
+    border-bottom: 2px solid #a5b4fc;
+    border-right: 2px solid #a5b4fc;
+    padding: 20px;
+    margin: auto;
+    width: 50%;
+}
+.section-a-propos h1{
+    margin-bottom: 50px;
+    text-align: center;
+}
+.section-a-propos h2{
+    margin : 20px 20px;
+    text-align: center;
+}
+.section-a-propos .btn{
+    margin : 20px 20px;
+    text-align: center;
+    color : #fff;
+}
+.section-a-propos .btn a{
+    color: #fff;
+}
+th, td{
+    border: 1px solid #a5b4fc;
+    padding: 20px 30px;
+}
+td{
+    padding: 80px;
+}
+table{
+    width: 100%;
+    text-align: center;
+    border-collapse: collapse;
+    margin: auto; 
+    max-width: 1000px;
+}
+@media screen and (max-width : 996px){
+    .tarifs{
+        display: none;
+    }
+}
